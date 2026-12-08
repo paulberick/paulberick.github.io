@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.paulberick.paulcalendar",
+      "sha256_cert_fingerprints": [
+        "17:9B:7F:64:99:FB:24:74:2C:6F:96:2E:6E:28:28:09:FA:24:AC:6C:B8:7E:8E:01:93:4F:01:07:81:72:45:0A"
+      ]
+    }
+  }
+]
